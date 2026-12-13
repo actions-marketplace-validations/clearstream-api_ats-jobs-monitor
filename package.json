@@ -1,0 +1,44 @@
+{
+  "name": "ats-jobs-monitor",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & GitHub Action to monitor Greenhouse, Lever & Ashby job boards for hiring signals — zero API key.",
+  "type": "module",
+  "main": "src/monitor.mjs",
+  "bin": {
+    "ats-jobs-monitor": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "keywords": [
+    "greenhouse",
+    "lever",
+    "ashby",
+    "ats",
+    "jobs-scraper",
+    "hiring-signals",
+    "recruiting",
+    "lead-generation",
+    "github-action",
+    "cli",
+    "apify",
+    "clearstream"
+  ],
+  "author": "ClearStream (@clearstream-api)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clearstream-api/ats-jobs-monitor.git"
+  },
+  "homepage": "https://clearstream-api.github.io/greenhouse-lever-ashby-ats-jobs-api.html"
+}
